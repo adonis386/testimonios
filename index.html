@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Videos Profesionales</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title">
+                IMPACTA A TUS CLIENTES<br>
+                <span class="highlight">CON VIDEOS PROFESIONALES</span><br>
+                QUE VENDEN
+            </h1>
+            <p class="hero-subtitle">
+                Sabemos cómo contar historias que atrapan, <strong>convierten y generan ventas reales.</strong>
+            </p>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">PORTAFOLIO EXCLUSIVO</h2>
+            <p class="section-subtitle">Con los mejores videos realizados por nuestro equipo experto en edición</p>
+            
+            <!-- Category Filter -->
+            <div class="category-filter">
+                <button class="filter-btn active" data-category="all">Todos</button>
+                <button class="filter-btn" data-category="realtors">Realtors</button>
+                <button class="filter-btn" data-category="terapeutas">Terapeutas</button>
+                <button class="filter-btn" data-category="doctores">Doctores</button>
+                <button class="filter-btn" data-category="negocios">Negocios</button>
+                <button class="filter-btn" data-category="salud">Salud & Bienestar</button>
+            </div>
+
+            <!-- Video Grid -->
+            <div class="video-grid" id="videoGrid">
+                <!-- Videos will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Modal -->
+    <div class="modal" id="videoModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="video-wrapper">
+                <iframe id="videoFrame" src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>¿Listo para que tus videos generen más ventas?</h2>
+            <p>En este portafolio encontrarás una <strong>selección exclusiva</strong> de nuestro trabajo realizado para clientes exitosos que ya están vendiendo más gracias a nuestros videos.</p>
+            <a href="#contact" class="btn-primary">Solicita tu presupuesto</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
